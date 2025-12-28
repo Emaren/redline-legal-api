@@ -4,3 +4,11 @@ venv-logs/
 venv/
 .env
 
+
+# Local env
+.conda-env
+.envrc
+.python-version
+
+# Tooling symlinks
+bin/

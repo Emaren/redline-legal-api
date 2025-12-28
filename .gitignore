@@ -12,3 +12,10 @@ venv/
 
 # Tooling symlinks
 bin/
+
+# Python runtime / local
+__pycache__/
+*.pyc
+.venv/
+venv/
+venv-logs/
